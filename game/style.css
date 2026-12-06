@@ -1,0 +1,32 @@
+/* KEEPER OF THE LAST LIGHT — page chrome. The game itself is painted
+   on the canvas; this only centres it on a dark page. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #08161d;
+  color: #e8e2d4;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 12px 24px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0b2027;
+  border: 1px solid #4a3a26;
+  border-radius: 6px;
+  cursor: default;
+}
+
+.help {
+  margin: 10px 4px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(232, 226, 212, 0.7);
+}
